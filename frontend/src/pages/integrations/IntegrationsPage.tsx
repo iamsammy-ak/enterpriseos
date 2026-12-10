@@ -8,7 +8,7 @@ import { dateTime, duration, label as toLabel, number } from '../../lib/format'
 import { useAgentRecord } from '../../state/dock'
 import { useSession } from '../../state/session'
 import { DataTable, ResourceTable, type Column } from '../../components/DataTable'
-import { ModulePage, useModuleTabs } from '../../components/Module'
+import { ModulePage, UnknownTab, useModuleTabs } from '../../components/Module'
 import { ErrorBanner, useWrite } from '../../components/Outcome'
 import { ConfirmDialog, Dialog, Drawer, DrawerSection } from '../../components/overlays'
 import { EmptyState, QueryView } from '../../components/states'
@@ -847,6 +847,7 @@ export default function IntegrationsPage() {
         <Route path="imports" element={<ImportsTab onImport={startImport} />} />
         <Route path="webhooks" element={<WebhooksTab />} />
         <Route path="sync-log" element={<SyncLogTab />} />
+        <Route path="*" element={<UnknownTab to="/integrations" label="Integrations" />} />
       </Routes>
       {wizard || importId ? (
         <ImportWizard

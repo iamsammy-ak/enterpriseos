@@ -10,7 +10,7 @@ import { useOptions, useSession } from '../state/session'
 import { AskAboutRecord } from '../agent/AgentDock'
 import { ApprovalChain } from '../agent/blocks'
 import { DataTable, ResourceTable, type Column, type FilterDef } from '../components/DataTable'
-import { ModulePage, useModuleTabs } from '../components/Module'
+import { ModulePage, UnknownTab, useModuleTabs } from '../components/Module'
 import { ErrorBanner, OutcomeBanner, useWrite } from '../components/Outcome'
 import { Dialog, Drawer, DrawerSection } from '../components/overlays'
 import { QueryView } from '../components/states'
@@ -386,6 +386,7 @@ export default function ApprovalsPage() {
             </PageBody>
           }
         />
+        <Route path="*" element={<UnknownTab to="/approvals" label="Approvals" />} />
       </Routes>
     </ModulePage>
   )

@@ -9,7 +9,7 @@ import { useOptions, useSession } from '../../state/session'
 import { BarList, ChartWithTable, SegmentBar } from '../../components/charts'
 import { DataTable, ExportMenu, ResourceTable, useClientSort, type Column } from '../../components/DataTable'
 import { FormDialog, numberOrUndefined, textOrUndefined } from '../../components/FormDialog'
-import { ModulePage, TabRedirect, useModuleTabs } from '../../components/Module'
+import { ModulePage, TabRedirect, UnknownTab, useModuleTabs } from '../../components/Module'
 import { useWrite } from '../../components/Outcome'
 import { QueryView } from '../../components/states'
 import { Badge, Button, Card, CardHeader, Meter, Note, PageBody, Select, Stat, cx } from '../../components/ui'
@@ -497,6 +497,7 @@ export default function FinancePage() {
         <Route path="budgets" element={<Budgets />} />
         <Route path="ledger" element={<Ledger />} />
         <Route path="reports" element={<Reports />} />
+        <Route path="*" element={<UnknownTab to="/finance" label="Finance" />} />
       </Routes>
     </ModulePage>
   )

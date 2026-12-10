@@ -8,7 +8,7 @@ import { date, label as toLabel, number } from '../lib/format'
 import { useOptions, useSession } from '../state/session'
 import { EngineChip } from '../agent/RunTrace'
 import { DataTable } from '../components/DataTable'
-import { ModulePage, TabRedirect, useModuleTabs } from '../components/Module'
+import { ModulePage, TabRedirect, UnknownTab, useModuleTabs } from '../components/Module'
 import { ErrorBanner, useWrite } from '../components/Outcome'
 import { ConfirmDialog } from '../components/overlays'
 import { QueryView } from '../components/states'
@@ -545,6 +545,7 @@ export default function AdminPage() {
         <Route path="autonomy" element={<AutonomyTab />} />
         <Route path="model" element={<ModelTab />} />
         <Route path="system" element={<SystemTab />} />
+        <Route path="*" element={<UnknownTab to="/admin" label="Administration" />} />
       </Routes>
     </ModulePage>
   )

@@ -10,7 +10,7 @@ import { useOptions, useSession } from '../state/session'
 import { AskAboutRecord } from '../agent/AgentDock'
 import { DataTable, ResourceTable, type Column, type FilterDef } from '../components/DataTable'
 import { FormDialog, numberOrUndefined, textOrUndefined } from '../components/FormDialog'
-import { ModulePage, useModuleTabs } from '../components/Module'
+import { ModulePage, UnknownTab, useModuleTabs } from '../components/Module'
 import { ErrorBanner, useWrite } from '../components/Outcome'
 import { EmptyState, QueryView } from '../components/states'
 import { Avatar, Badge, Button, Card, CardHeader, Facts, LocalTabs, Meter, Note, PageBody, Select, SimulatedBadge, Stat, StatusBadge, cx } from '../components/ui'
@@ -584,6 +584,7 @@ export default function ProjectsPage() {
         <Route path="tasks" element={<TasksTab />} />
         <Route path="allocation" element={<AllocationTab />} />
         <Route path=":id" element={<ProjectDetail />} />
+        <Route path="*" element={<UnknownTab to="/projects" label="Projects" />} />
       </Routes>
     </ModulePage>
   )

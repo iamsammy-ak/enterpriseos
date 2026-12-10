@@ -28,7 +28,8 @@ projects and approvals), so that every screen and every request has real data be
 | --- | --- |
 | Finance, HR, Procurement, Projects, Sales, Documents, Approvals, Audit, Administration | Real: SQLite records, double-entry ledger, server-side permission checks, approval chains, exports. |
 | Agent | Real: 65 typed tools, action previews with bound confirmations, result verification, audit trail. Deterministic by default; a model is optional. |
-| Workflow engine | Real: 7 templates and a graph editor API; steps call the same services; approval steps pause and resume. |
+| Workflow engine | Real: 7 templates and a node editor; steps call the same services; approval steps pause and resume. |
+| Web app | Real: every figure, label and agent reply on screen comes from the API. The interface holds no demo data of its own and shows success only after the server confirms it. |
 | File import (.xlsx, .csv), published Google Sheet (CSV link), REST pull | Real: mapping, validation, idempotent import, undo. |
 | Webhooks (in and out), n8n, Zapier | Real: signed deliveries with a log; "connected" only after a real 2xx. |
 | CompanyBrain knowledge layer | Real client: health check and question answering against a running CompanyBrain. Not connected by default. |
@@ -51,6 +52,9 @@ enterpriseos serve                               # http://127.0.0.1:8800
 
 Python 3.10 or newer. The first start creates the data folder (`~/.enterpriseos`, or `$ENTERPRISEOS_HOME`) and seeds
 the demo company relative to today's date, so "this month" and "this quarter" always have data.
+
+The web app is already built into the package (`src/enterpriseos/web`), so Node.js is not needed to run it. Open
+the address above, choose a demo user and start with the dashboard or with the agent.
 
 Other commands:
 
@@ -108,6 +112,28 @@ can and cannot do.
 - **Administration.** Users and roles, the permission matrix, how much the agent may do without asking, the
   optional model.
 
+### The web app
+
+One shell around every module: a sidebar with the company selector and the fourteen sections, a search and command
+palette (Ctrl+K), notifications, and an "Ask agent" panel that opens beside any page and knows which page or record
+you are looking at. It works from a 1440px desktop down to a 390px phone.
+
+A few rules the interface follows everywhere:
+
+- **The server decides.** Permissions from `/api/auth/me` are used only to hide or lock controls. A section your
+  role cannot open is shown locked with the permission it needs, and a refused request renders "You don't have
+  access to this" with the missing permission instead of an empty page.
+- **Nothing is confirmed early.** A form reports what actually happened (executed, auto-approved, submitted for
+  approval or saved as a draft) from the server's answer. In the agent, an action preview has to be confirmed, and
+  a request that needs approval stays "awaiting approval" until somebody else decides it in the Approval Center.
+- **Simulated is always labelled.** A simulator card can never look connected, and records loaded by a simulator
+  carry a "Simulated" badge in every list, drawer, sync log and agent reply until they are removed.
+- **Keys are write-only.** The model settings form never displays a stored key, only that one exists.
+
+The import wizard walks through upload, sheet and record type, column mapping, validation and import, and every
+import can be undone. The workflow editor is a node canvas: start from a template, add steps from the palette, edit
+a step in the inspector, validate, save, run, and read the step-by-step timeline of each run.
+
 ## Architecture
 
 ```mermaid
@@ -128,7 +154,9 @@ agent cannot do more than its user: it has no other way in. Details in
 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md); every endpoint with its permission and shapes in
 [`docs/API.md`](docs/API.md) (also live at `/docs`).
 
-Stack: Python, FastAPI, SQLite (standard library driver, no ORM), Pydantic; React and TypeScript for the web app.
+Stack: Python, FastAPI, SQLite (standard library driver, no ORM), Pydantic. The web app is React 18 and TypeScript
+built with Vite, with Tailwind CSS, TanStack Query for server state, Recharts for charts and React Flow for the
+workflow editor. Fonts and scripts are bundled; nothing is loaded from a CDN at run time.
 
 ## Connecting a model (optional)
 
@@ -203,6 +231,20 @@ pytest -q
 ```
 
 The tests run offline against temporary data folders with a pinned date.
+
+The web app lives in `frontend/` (Node.js 20 or newer):
+
+```bash
+cd frontend
+npm ci
+npm run dev          # http://localhost:5183, proxies /api to a server running on port 8800
+npm run typecheck
+npm test             # component and flow tests (Vitest, Testing Library) against a stubbed fetch
+npm run build        # type-checks, then writes the production build to ../src/enterpriseos/web
+```
+
+The built folder is committed so that `pip install` gives a working application. Rebuild it after changing anything
+under `frontend/src`. `npm run types` regenerates the API types from a running server's OpenAPI document.
 
 ## Trademarks
 

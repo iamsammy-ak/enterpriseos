@@ -291,7 +291,7 @@ export function Composer({ onSend, busy, onStop, placeholder, contextLabel, auto
           onKeyDown={onKey}
           placeholder={placeholder ?? 'Ask about your company or tell the agent what to do'}
           aria-label="Message to the agent"
-          className="max-h-40 min-h-[36px] flex-1 resize-none bg-transparent px-1.5 py-2 text-sm text-fg placeholder:text-fg-3 focus:outline-none"
+          className="max-h-40 min-h-[36px] min-w-0 flex-1 resize-none bg-transparent px-1.5 py-2 text-sm text-fg placeholder:overflow-hidden placeholder:text-ellipsis placeholder:whitespace-nowrap placeholder:text-fg-3 focus:outline-none"
         />
         {busy && onStop ? (
           <button type="button" aria-label="Stop" title="Stop waiting for the answer" onClick={onStop} className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-sunken text-fg hover:bg-line">

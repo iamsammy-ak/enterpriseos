@@ -11,7 +11,7 @@ import { AskAboutRecord } from '../../agent/AgentDock'
 import { BarList, ChartWithTable } from '../../components/charts'
 import { DataTable, ResourceTable, useClientSort, type Column } from '../../components/DataTable'
 import { FormDialog, numberOrUndefined, textOrUndefined } from '../../components/FormDialog'
-import { ModulePage, useModuleTabs } from '../../components/Module'
+import { ModulePage, UnknownTab, useModuleTabs } from '../../components/Module'
 import { ApprovalSummary, ErrorBanner, useWrite } from '../../components/Outcome'
 import { Drawer, DrawerSection } from '../../components/overlays'
 import { EmptyState, QueryView } from '../../components/states'
@@ -1103,6 +1103,7 @@ export default function HrPage() {
         <Route path="recruitment" element={<RecruitmentTab />} />
         <Route path="payroll" element={<PayrollTab />} />
         <Route path="onboarding" element={<OnboardingTab />} />
+        <Route path="*" element={<UnknownTab to="/hr" label="Human Resources" />} />
       </Routes>
     </ModulePage>
   )

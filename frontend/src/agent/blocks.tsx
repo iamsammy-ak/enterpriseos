@@ -334,13 +334,16 @@ export function ComparisonBlockView({ block, context }: { block: ComparisonBlock
 /* ---------- record ---------- */
 
 export function RecordBlockView({ block, context }: { block: RecordBlock; context?: BlockContext }) {
+  // A stored message keeps the status the record had then. Once the approval it waited for is decided,
+  // say that the badge is a snapshot instead of showing it next to the live approval as if it were current.
+  const stale = block.status === 'pending_approval' && Boolean(context?.liveApproval) && context?.liveApproval?.status !== 'pending'
   return (
     <BlockShell
       title={
         <span className="flex flex-wrap items-center gap-2">
           <FileText className="h-3.5 w-3.5 text-fg-3" aria-hidden />
           {block.title}
-          {block.status ? <StatusBadge status={block.status} /> : null}
+          {block.status ? stale ? <Badge tone="neutral">{toLabel(block.status)} when this was written</Badge> : <StatusBadge status={block.status} /> : null}
           {block.simulated ? <SimulatedBadge /> : null}
         </span>
       }
@@ -515,7 +518,10 @@ export function ConfirmationCard({ block, context }: { block: ActionPreviewBlock
   const cancelling = context?.busy === `cancel:${runId}`
 
   let resolved: { text: string; tone: 'ok' | 'neutral' | 'warn' | 'danger' } | null = null
-  if (!waiting) {
+  if (status === 'streaming') {
+    // The run is still arriving: the buttons appear once the server has stored the preview.
+    resolved = { text: 'Preparing the preview. Nothing has been executed.', tone: 'neutral' }
+  } else if (!waiting) {
     if (status === 'cancelled') resolved = { text: 'Cancelled. Nothing was executed.', tone: 'neutral' }
     else if (status === 'failed') resolved = { text: 'Confirmed, but the action failed. See the result below.', tone: 'danger' }
     else if (status === 'denied') resolved = { text: 'Denied. Nothing was executed.', tone: 'danger' }

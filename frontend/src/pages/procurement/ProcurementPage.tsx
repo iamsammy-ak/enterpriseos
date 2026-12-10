@@ -12,7 +12,7 @@ import { ComparisonBlockView } from '../../agent/blocks'
 import { BarList, ChartWithTable } from '../../components/charts'
 import { DataTable, ResourceTable, useClientSort, type Column, type FilterDef } from '../../components/DataTable'
 import { FormDialog, numberOrUndefined, textOrUndefined } from '../../components/FormDialog'
-import { ModulePage, TabRedirect, useModuleTabs } from '../../components/Module'
+import { ModulePage, TabRedirect, UnknownTab, useModuleTabs } from '../../components/Module'
 import { ApprovalSummary, ErrorBanner, OutcomeBanner, useWrite } from '../../components/Outcome'
 import { ConfirmDialog, Drawer, DrawerSection } from '../../components/overlays'
 import { EmptyState, QueryView } from '../../components/states'
@@ -1116,6 +1116,7 @@ export default function ProcurementPage() {
         <Route path="purchase-orders/:id" element={<PurchaseOrdersTab />} />
         <Route path="quotations" element={<QuotationsTab />} />
         <Route path="deliveries" element={<DeliveriesTab />} />
+        <Route path="*" element={<UnknownTab to="/procurement" label="Procurement" />} />
       </Routes>
     </ModulePage>
   )

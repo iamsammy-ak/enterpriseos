@@ -21,7 +21,7 @@ function KpiTile({ kpi }: { kpi: DashboardKpi }) {
   const body = (
     <>
       <div className="text-xs text-fg-3">{kpi.label}</div>
-      <div className="nums mt-1 text-[1.375rem] font-semibold leading-7 tracking-tight text-fg">{byFormat(kpi.value, kpi.format)}</div>
+      <div className="nums mt-1 break-words text-lg font-semibold leading-7 tracking-tight text-fg sm:text-[1.375rem]">{byFormat(kpi.value, kpi.format)}</div>
       <div className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs">
         {change !== null && change !== undefined ? (
           <span className={cx('nums inline-flex items-center gap-0.5 font-medium', good ? 'text-ok' : 'text-danger')}>

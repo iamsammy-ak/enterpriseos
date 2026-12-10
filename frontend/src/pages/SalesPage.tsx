@@ -11,7 +11,7 @@ import { AskAboutRecord } from '../agent/AgentDock'
 import { ChartWithTable } from '../components/charts'
 import { DataTable, ResourceTable, type Column, type FilterDef } from '../components/DataTable'
 import { FormDialog, numberOrUndefined, textOrUndefined } from '../components/FormDialog'
-import { ModulePage, useModuleTabs } from '../components/Module'
+import { ModulePage, UnknownTab, useModuleTabs } from '../components/Module'
 import { ErrorBanner, useWrite } from '../components/Outcome'
 import { Drawer, DrawerSection } from '../components/overlays'
 import { QueryView } from '../components/states'
@@ -177,7 +177,7 @@ function PipelineTab() {
                     <header className="border-b border-line px-3 py-2">
                       <div className="flex items-center justify-between">
                         <StatusBadge status={stage} />
-                        <span className="nums text-xs text-fg-3">{list.length} deals</span>
+                        <span className="nums text-xs text-fg-3">{list.length} {list.length === 1 ? 'deal' : 'deals'}</span>
                       </div>
                       {summary ? (
                         <div className="nums mt-1 text-xs text-fg-2">
@@ -456,6 +456,7 @@ export default function SalesPage() {
         <Route path="customers" element={<CustomersTab />} />
         <Route path="customers/:id" element={<CustomersTab />} />
         <Route path="deals" element={<DealsTab />} />
+        <Route path="*" element={<UnknownTab to="/sales" label="Sales & CRM" />} />
       </Routes>
     </ModulePage>
   )

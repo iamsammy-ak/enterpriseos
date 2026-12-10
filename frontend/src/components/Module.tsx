@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react'
-import { Navigate } from 'react-router-dom'
+import { Link, Navigate } from 'react-router-dom'
 import { useSession } from '../state/session'
 import { AskAgent } from '../agent/AgentDock'
 import { PageHeader, RouteTabs, type TabItem } from './ui'
-import { NoAccess } from './states'
+import { EmptyState, NoAccess } from './states'
 
 export interface TabDef {
   to: string
@@ -49,4 +49,13 @@ export function ModulePage({ title, description, module, tabs, actions, children
 export function TabRedirect({ to, fallback }: { to: string | null; fallback?: ReactNode }) {
   if (!to) return <>{fallback ?? <NoAccess message="Your role cannot use any section of this area." />}</>
   return <Navigate to={to} replace />
+}
+
+/** Shown for a path inside a module that matches no tab, so a stale or mistyped link is never a blank page. */
+export function UnknownTab({ to, label }: { to: string; label: string }) {
+  return (
+    <div className="p-4 sm:p-6" data-testid="unknown-tab">
+      <EmptyState title="This page does not exist" body="The address does not match any section here." action={<Link to={to} className="text-sm font-medium text-accent-text hover:underline">Go to {label}</Link>} />
+    </div>
+  )
 }

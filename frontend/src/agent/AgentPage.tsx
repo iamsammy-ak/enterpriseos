@@ -1,4 +1,4 @@
-import { useCallback, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Bot, History, MessageSquarePlus, Pencil, Trash2, Wrench, X } from 'lucide-react'
@@ -167,7 +167,14 @@ export default function AgentPage() {
   const health = useHealth().data
   const activeId = conversationId ?? null
   const onConversation = useCallback((id: string) => navigate(`/agent/${id}`, { replace: true }), [navigate])
+  const client = useQueryClient()
   const convo = useConversation(activeId, onConversation)
+  // Opening a conversation refreshes its runs on the server (an approval may have been decided since):
+  // keep the history list in step with what the thread now shows.
+  const lastStatus = [...convo.messages].reverse().find((message) => message.run)?.run?.status ?? null
+  useEffect(() => {
+    if (lastStatus) void client.invalidateQueries({ queryKey: ['agent', 'conversations'] })
+  }, [client, lastStatus, activeId])
   const [module, setModule] = useState<(typeof PROMPT_MODULES)[number]>('agent')
   const [historyOpen, setHistoryOpen] = useState(false)
   const [capabilities, setCapabilities] = useState(false)
