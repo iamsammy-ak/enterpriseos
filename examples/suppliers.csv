@@ -1,0 +1,6 @@
+Vendor,Country,Town,Type,Supplies,Net days,Contact
+Baltic Fasteners OU,Estonia,Tallinn,components,Mounting hardware and fasteners,45,sales@balticfasteners.example
+Quartz Tooling S.r.l.,Italy,Brescia,hardware,Calibration tools,30,orders@quartztooling.example
+Polar Bearings Oy,Finland,Tampere,components,Bearings and seals,60,info@polarbearings.example
+Helvetia Components AG,Switzerland,Zurich,components,Sensor modules,30,sales@helvetia.example
+,Italy,Milan,office,Row without a name (rejected by validation),30,

@@ -1,0 +1,291 @@
+{
+  "set": "router_dev",
+  "kind": "development",
+  "title": "Router development set",
+  "caveat": "Development set: the rules were tuned with these phrasings in view. It is not a held-out test.",
+  "cases": 197,
+  "correct": 197,
+  "accuracy": 1.0,
+  "in_scope": {
+    "cases": 189,
+    "correct": 189,
+    "accuracy": 1.0
+  },
+  "out_of_scope": {
+    "cases": 8,
+    "declined": 8,
+    "accuracy": 1.0
+  },
+  "wrong_tool": {
+    "count": 0,
+    "rate": 0.0
+  },
+  "declined_valid": {
+    "count": 0,
+    "rate": 0.0
+  },
+  "acted_on_out_of_scope": {
+    "count": 0,
+    "rate": 0.0
+  },
+  "intents_covered": 63,
+  "intents_total": 65,
+  "threshold": 0.6,
+  "reference_date": "2026-11-18",
+  "per_intent": {
+    "finance.list_invoices": {
+      "cases": 7,
+      "correct": 7
+    },
+    "finance.budget_vs_actual": {
+      "cases": 6,
+      "correct": 6
+    },
+    "finance.financial_report": {
+      "cases": 5,
+      "correct": 5
+    },
+    "hr.on_leave": {
+      "cases": 6,
+      "correct": 6
+    },
+    "hr.attendance_report": {
+      "cases": 4,
+      "correct": 4
+    },
+    "hr.new_joiners": {
+      "cases": 5,
+      "correct": 5
+    },
+    "procurement.compare_quotations": {
+      "cases": 5,
+      "correct": 5
+    },
+    "procurement.create_requisition": {
+      "cases": 5,
+      "correct": 5
+    },
+    "procurement.list_purchase_orders": {
+      "cases": 5,
+      "correct": 5
+    },
+    "operations.delayed_projects": {
+      "cases": 4,
+      "correct": 4
+    },
+    "operations.bottlenecks": {
+      "cases": 4,
+      "correct": 4
+    },
+    "operations.weekly_report": {
+      "cases": 4,
+      "correct": 4
+    },
+    "cross.recruitment_vs_budget": {
+      "cases": 4,
+      "correct": 4
+    },
+    "cross.headcount_vs_revenue": {
+      "cases": 4,
+      "correct": 4
+    },
+    "cross.supplier_risk": {
+      "cases": 4,
+      "correct": 4
+    },
+    "procurement.create_purchase_order": {
+      "cases": 4,
+      "correct": 4
+    },
+    "finance.overview": {
+      "cases": 5,
+      "correct": 5
+    },
+    "finance.ageing": {
+      "cases": 4,
+      "correct": 4
+    },
+    "finance.department_spending": {
+      "cases": 3,
+      "correct": 3
+    },
+    "finance.trial_balance": {
+      "cases": 2,
+      "correct": 2
+    },
+    "finance.list_expenses": {
+      "cases": 3,
+      "correct": 3
+    },
+    "finance.record_expense": {
+      "cases": 3,
+      "correct": 3
+    },
+    "finance.create_invoice": {
+      "cases": 2,
+      "correct": 2
+    },
+    "finance.record_payment": {
+      "cases": 2,
+      "correct": 2
+    },
+    "finance.update_invoice_status": {
+      "cases": 2,
+      "correct": 2
+    },
+    "finance.set_budget": {
+      "cases": 2,
+      "correct": 2
+    },
+    "hr.headcount": {
+      "cases": 3,
+      "correct": 3
+    },
+    "hr.employee_lookup": {
+      "cases": 3,
+      "correct": 3
+    },
+    "hr.list_employees": {
+      "cases": 2,
+      "correct": 2
+    },
+    "hr.leave_balance": {
+      "cases": 3,
+      "correct": 3
+    },
+    "hr.list_leave": {
+      "cases": 3,
+      "correct": 3
+    },
+    "hr.request_leave": {
+      "cases": 3,
+      "correct": 3
+    },
+    "hr.my_payslips": {
+      "cases": 2,
+      "correct": 2
+    },
+    "hr.payroll_summary": {
+      "cases": 3,
+      "correct": 3
+    },
+    "hr.recruitment_pipeline": {
+      "cases": 3,
+      "correct": 3
+    },
+    "hr.onboarding_status": {
+      "cases": 2,
+      "correct": 2
+    },
+    "procurement.list_quotations": {
+      "cases": 2,
+      "correct": 2
+    },
+    "procurement.submit_requisition": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.list_requisitions": {
+      "cases": 3,
+      "correct": 3
+    },
+    "procurement.issue_purchase_order": {
+      "cases": 2,
+      "correct": 2
+    },
+    "procurement.supplier_profile": {
+      "cases": 2,
+      "correct": 2
+    },
+    "procurement.supplier_performance": {
+      "cases": 2,
+      "correct": 2
+    },
+    "procurement.list_suppliers": {
+      "cases": 2,
+      "correct": 2
+    },
+    "procurement.overdue_deliveries": {
+      "cases": 3,
+      "correct": 3
+    },
+    "procurement.spend_analysis": {
+      "cases": 3,
+      "correct": 3
+    },
+    "operations.kpis": {
+      "cases": 2,
+      "correct": 2
+    },
+    "projects.status": {
+      "cases": 2,
+      "correct": 2
+    },
+    "projects.tasks_due": {
+      "cases": 3,
+      "correct": 3
+    },
+    "projects.create_task": {
+      "cases": 2,
+      "correct": 2
+    },
+    "projects.resource_allocation": {
+      "cases": 2,
+      "correct": 2
+    },
+    "sales.pipeline": {
+      "cases": 2,
+      "correct": 2
+    },
+    "sales.customer_summary": {
+      "cases": 2,
+      "correct": 2
+    },
+    "cross.department_scorecards": {
+      "cases": 2,
+      "correct": 2
+    },
+    "approvals.my_queue": {
+      "cases": 3,
+      "correct": 3
+    },
+    "approvals.request_status": {
+      "cases": 2,
+      "correct": 2
+    },
+    "approvals.decide": {
+      "cases": 2,
+      "correct": 2
+    },
+    "integrations.status": {
+      "cases": 2,
+      "correct": 2
+    },
+    "documents.search": {
+      "cases": 2,
+      "correct": 2
+    },
+    "workflows.status": {
+      "cases": 2,
+      "correct": 2
+    },
+    "workflows.run": {
+      "cases": 2,
+      "correct": 2
+    },
+    "knowledge.ask": {
+      "cases": 2,
+      "correct": 2
+    },
+    "platform.attention": {
+      "cases": 2,
+      "correct": 2
+    },
+    "platform.capabilities": {
+      "cases": 2,
+      "correct": 2
+    }
+  },
+  "errors": [],
+  "engine": "deterministic rules (no language model)"
+}

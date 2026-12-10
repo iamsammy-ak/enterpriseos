@@ -1,0 +1,197 @@
+{"text": "Show me the outstanding invoices for this month.", "intent": "finance.list_invoices", "source": "brief"}
+{"text": "Compare actual expenditure with our quarterly budget.", "intent": "finance.budget_vs_actual", "source": "brief"}
+{"text": "Prepare a financial report for management.", "intent": "finance.financial_report", "source": "brief"}
+{"text": "Show me employees currently on leave.", "intent": "hr.on_leave", "source": "brief"}
+{"text": "Prepare the monthly attendance report.", "intent": "hr.attendance_report", "source": "brief"}
+{"text": "How many employees joined this quarter?", "intent": "hr.new_joiners", "source": "brief"}
+{"text": "Compare our three latest supplier quotations.", "intent": "procurement.compare_quotations", "source": "brief"}
+{"text": "Create a purchase requisition for 20 monitors.", "intent": "procurement.create_requisition", "source": "brief"}
+{"text": "Show all pending purchase orders.", "intent": "procurement.list_purchase_orders", "source": "brief"}
+{"text": "Which projects are delayed?", "intent": "operations.delayed_projects", "source": "brief"}
+{"text": "Identify operational bottlenecks.", "intent": "operations.bottlenecks", "source": "brief"}
+{"text": "Prepare a weekly operational report.", "intent": "operations.weekly_report", "source": "brief"}
+{"text": "Show me how recruitment expenditure has affected our quarterly budget.", "intent": "cross.recruitment_vs_budget", "source": "brief"}
+{"text": "Compare employee headcount growth with revenue growth.", "intent": "cross.headcount_vs_revenue", "source": "brief"}
+{"text": "Identify suppliers with overdue deliveries and outstanding invoices.", "intent": "cross.supplier_risk", "source": "brief"}
+{"text": "Create a purchase order for 10 laptops.", "intent": "procurement.create_purchase_order", "source": "brief"}
+{"text": "which invoices are still unpaid", "intent": "finance.list_invoices"}
+{"text": "list overdue supplier invoices", "intent": "finance.list_invoices"}
+{"text": "open invoices for Alpine Retail Group", "intent": "finance.list_invoices"}
+{"text": "invoices due this month that have not been paid", "intent": "finance.list_invoices"}
+{"text": "show me all overdue receivables invoices", "intent": "finance.list_invoices"}
+{"text": "outstanding invoces this month", "intent": "finance.list_invoices", "note": "typo"}
+{"text": "are we over budget this quarter", "intent": "finance.budget_vs_actual"}
+{"text": "budget versus actual for Engineering", "intent": "finance.budget_vs_actual"}
+{"text": "how much of the quarterly budget have we used", "intent": "finance.budget_vs_actual"}
+{"text": "compare spending against budget for last quarter", "intent": "finance.budget_vs_actual"}
+{"text": "which departments exceeded their budget", "intent": "finance.budget_vs_actual"}
+{"text": "generate the monthly financial report", "intent": "finance.financial_report"}
+{"text": "I need a P&L summary for Q3", "intent": "finance.financial_report"}
+{"text": "financial report for the board, last quarter", "intent": "finance.financial_report"}
+{"text": "put together the management finance report", "intent": "finance.financial_report"}
+{"text": "what was our revenue last month", "intent": "finance.overview"}
+{"text": "how profitable were we this quarter", "intent": "finance.overview"}
+{"text": "show income and expenses year to date", "intent": "finance.overview"}
+{"text": "net profit for the last 12 months", "intent": "finance.overview"}
+{"text": "what is our profit margin", "intent": "finance.overview"}
+{"text": "show the receivables ageing", "intent": "finance.ageing"}
+{"text": "who owes us money and for how long", "intent": "finance.ageing"}
+{"text": "payables ageing report", "intent": "finance.ageing"}
+{"text": "aged debtors", "intent": "finance.ageing"}
+{"text": "show spending by department this quarter", "intent": "finance.department_spending"}
+{"text": "which department spent the most last month", "intent": "finance.department_spending"}
+{"text": "department-wise expenditure", "intent": "finance.department_spending"}
+{"text": "trial balance for last month", "intent": "finance.trial_balance"}
+{"text": "show the general ledger overview", "intent": "finance.trial_balance"}
+{"text": "show my expenses", "intent": "finance.list_expenses"}
+{"text": "list expenses waiting for approval", "intent": "finance.list_expenses"}
+{"text": "travel expenses this quarter", "intent": "finance.list_expenses"}
+{"text": "record an expense of EUR 84 for a client lunch", "intent": "finance.record_expense"}
+{"text": "log a EUR 640 train ticket to Munich", "intent": "finance.record_expense"}
+{"text": "submit my hotel receipt, 210 euros", "intent": "finance.record_expense"}
+{"text": "create an invoice for Solara Hotels for EUR 12,000", "intent": "finance.create_invoice"}
+{"text": "add a supplier invoice from Orbis Packaging, EUR 3,400", "intent": "finance.create_invoice"}
+{"text": "record a payment for INV-2026-0142", "intent": "finance.record_payment"}
+{"text": "mark BILL-2026-0007 as paid", "intent": "finance.record_payment"}
+{"text": "send invoice INV-2026-0150", "intent": "finance.update_invoice_status"}
+{"text": "void invoice INV-2026-0003", "intent": "finance.update_invoice_status"}
+{"text": "increase the Sales marketing budget to EUR 40,000 this quarter", "intent": "finance.set_budget"}
+{"text": "set the HR training budget for Q1 2027 to 12,000 euros", "intent": "finance.set_budget"}
+{"text": "who is off today", "intent": "hr.on_leave"}
+{"text": "who's on holiday this Friday", "intent": "hr.on_leave"}
+{"text": "which employees are away right now", "intent": "hr.on_leave"}
+{"text": "show me employes curently on leave", "intent": "hr.on_leave", "note": "typos"}
+{"text": "is anyone in Engineering on leave today", "intent": "hr.on_leave"}
+{"text": "attendance for Engineering last month", "intent": "hr.attendance_report"}
+{"text": "how was attendance this month", "intent": "hr.attendance_report"}
+{"text": "attendance report for October", "intent": "hr.attendance_report"}
+{"text": "who started last month", "intent": "hr.new_joiners"}
+{"text": "new hires this year", "intent": "hr.new_joiners"}
+{"text": "how many people joined in Q3", "intent": "hr.new_joiners"}
+{"text": "list the new joiners this quarter", "intent": "hr.new_joiners"}
+{"text": "how many employees do we have", "intent": "hr.headcount"}
+{"text": "headcount by department", "intent": "hr.headcount"}
+{"text": "what is our team size", "intent": "hr.headcount"}
+{"text": "who is Stefan Novak", "intent": "hr.employee_lookup"}
+{"text": "show Hannah Vogel's profile", "intent": "hr.employee_lookup"}
+{"text": "what is Tom Becker's salary", "intent": "hr.employee_lookup"}
+{"text": "list employees in Sales", "intent": "hr.list_employees"}
+{"text": "show the engineering team", "intent": "hr.list_employees"}
+{"text": "how many leave days do I have left", "intent": "hr.leave_balance"}
+{"text": "what is my holiday balance", "intent": "hr.leave_balance"}
+{"text": "my remaining vacation", "intent": "hr.leave_balance"}
+{"text": "show pending leave requests", "intent": "hr.list_leave"}
+{"text": "which leave requests are waiting for approval", "intent": "hr.list_leave"}
+{"text": "my leave requests", "intent": "hr.list_leave"}
+{"text": "request leave from 3 March to 7 March", "intent": "hr.request_leave"}
+{"text": "I need next Friday off", "intent": "hr.request_leave"}
+{"text": "book annual leave 12-16 January", "intent": "hr.request_leave"}
+{"text": "show my payslips", "intent": "hr.my_payslips"}
+{"text": "what was my net pay last month", "intent": "hr.my_payslips"}
+{"text": "show the payroll summary", "intent": "hr.payroll_summary"}
+{"text": "what did payroll cost last quarter", "intent": "hr.payroll_summary"}
+{"text": "payroll by department", "intent": "hr.payroll_summary"}
+{"text": "show the recruitment pipeline", "intent": "hr.recruitment_pipeline"}
+{"text": "how many open positions do we have", "intent": "hr.recruitment_pipeline"}
+{"text": "where are we with hiring", "intent": "hr.recruitment_pipeline"}
+{"text": "how is onboarding going", "intent": "hr.onboarding_status"}
+{"text": "which onboarding tasks are overdue", "intent": "hr.onboarding_status"}
+{"text": "which monitor quotation is best", "intent": "procurement.compare_quotations"}
+{"text": "compare the laptop quotes", "intent": "procurement.compare_quotations"}
+{"text": "compare the latest 3 quotations from suppliers", "intent": "procurement.compare_quotations"}
+{"text": "which supplier offers the best quote for monitors", "intent": "procurement.compare_quotations"}
+{"text": "show quotations from Vertex IT", "intent": "procurement.list_quotations"}
+{"text": "list valid quotations", "intent": "procurement.list_quotations"}
+{"text": "I need 3 office chairs", "intent": "procurement.create_requisition"}
+{"text": "raise a requisition for 5 laptops for the new joiners", "intent": "procurement.create_requisition"}
+{"text": "create a purchase request for 2 monitors", "intent": "procurement.create_requisition"}
+{"text": "please requisition 12 headsets", "intent": "procurement.create_requisition"}
+{"text": "submit PR-2026-0044 for approval", "intent": "procurement.submit_requisition"}
+{"text": "show my requisitions", "intent": "procurement.list_requisitions"}
+{"text": "which purchase requests are waiting for approval", "intent": "procurement.list_requisitions"}
+{"text": "list approved requisitions", "intent": "procurement.list_requisitions"}
+{"text": "which purchase orders are awaiting approval", "intent": "procurement.list_purchase_orders"}
+{"text": "list open POs for Vertex IT", "intent": "procurement.list_purchase_orders"}
+{"text": "purchase orders not yet delivered", "intent": "procurement.list_purchase_orders"}
+{"text": "show pending POs", "intent": "procurement.list_purchase_orders"}
+{"text": "draft a PO from quotation QUO-2026-0037", "intent": "procurement.create_purchase_order"}
+{"text": "order 25 monitors from Vertex IT", "intent": "procurement.create_purchase_order"}
+{"text": "raise a purchase order for 4 laptops", "intent": "procurement.create_purchase_order"}
+{"text": "issue PO-2026-0070 to the supplier", "intent": "procurement.issue_purchase_order"}
+{"text": "release purchase order PO-2026-0069", "intent": "procurement.issue_purchase_order"}
+{"text": "how is Meridian Logistics performing", "intent": "procurement.supplier_profile"}
+{"text": "tell me about Helvetia Components", "intent": "procurement.supplier_profile"}
+{"text": "which suppliers are least reliable", "intent": "procurement.supplier_performance"}
+{"text": "rank suppliers by delivery performance", "intent": "procurement.supplier_performance"}
+{"text": "list our suppliers", "intent": "procurement.list_suppliers"}
+{"text": "show hardware suppliers", "intent": "procurement.list_suppliers"}
+{"text": "which deliveries are overdue", "intent": "procurement.overdue_deliveries"}
+{"text": "late deliveries from Meridian", "intent": "procurement.overdue_deliveries"}
+{"text": "show delayed shipments", "intent": "procurement.overdue_deliveries"}
+{"text": "how much did procurement spend this quarter", "intent": "procurement.spend_analysis"}
+{"text": "procurement spending by supplier", "intent": "procurement.spend_analysis"}
+{"text": "has procurement expenditure gone up", "intent": "procurement.spend_analysis"}
+{"text": "are any projects behind schedule", "intent": "operations.delayed_projects"}
+{"text": "show projects at risk", "intent": "operations.delayed_projects"}
+{"text": "which projects are running late", "intent": "operations.delayed_projects"}
+{"text": "what is holding work up", "intent": "operations.bottlenecks"}
+{"text": "where are we stuck", "intent": "operations.bottlenecks"}
+{"text": "find the bottlenecks in operations", "intent": "operations.bottlenecks"}
+{"text": "weekly ops summary", "intent": "operations.weekly_report"}
+{"text": "what happened in operations this week", "intent": "operations.weekly_report"}
+{"text": "write the weekly operations report", "intent": "operations.weekly_report"}
+{"text": "show the operational KPIs", "intent": "operations.kpis"}
+{"text": "what is our on-time delivery rate", "intent": "operations.kpis"}
+{"text": "status of the Cloud Migration", "intent": "projects.status"}
+{"text": "show all active projects", "intent": "projects.status"}
+{"text": "what are my tasks", "intent": "projects.tasks_due"}
+{"text": "show my overdue tasks", "intent": "projects.tasks_due"}
+{"text": "tasks due this week", "intent": "projects.tasks_due"}
+{"text": "create a task to review the vendor shortlist by Friday", "intent": "projects.create_task"}
+{"text": "add a task: update the API documentation", "intent": "projects.create_task"}
+{"text": "who is over-allocated", "intent": "projects.resource_allocation"}
+{"text": "show resource allocation", "intent": "projects.resource_allocation"}
+{"text": "show the sales pipeline", "intent": "sales.pipeline"}
+{"text": "how many open deals do we have", "intent": "sales.pipeline"}
+{"text": "who are our biggest customers", "intent": "sales.customer_summary"}
+{"text": "how much does Solara Hotels owe us", "intent": "sales.customer_summary"}
+{"text": "is hiring over budget", "intent": "cross.recruitment_vs_budget"}
+{"text": "what do agency fees do to the HR budget", "intent": "cross.recruitment_vs_budget"}
+{"text": "recruitment spend against the quarterly budget", "intent": "cross.recruitment_vs_budget"}
+{"text": "is revenue growing faster than the team", "intent": "cross.headcount_vs_revenue"}
+{"text": "revenue per employee by quarter", "intent": "cross.headcount_vs_revenue"}
+{"text": "headcount growth versus revenue growth", "intent": "cross.headcount_vs_revenue"}
+{"text": "which vendors are late and still owed money", "intent": "cross.supplier_risk"}
+{"text": "supplier risk overview", "intent": "cross.supplier_risk"}
+{"text": "suppliers with late deliveries and unpaid invoices", "intent": "cross.supplier_risk"}
+{"text": "how are the departments performing", "intent": "cross.department_scorecards"}
+{"text": "compare department performance", "intent": "cross.department_scorecards"}
+{"text": "what do I need to approve", "intent": "approvals.my_queue"}
+{"text": "anything waiting for my sign-off", "intent": "approvals.my_queue"}
+{"text": "show my approvals", "intent": "approvals.my_queue"}
+{"text": "what is the status of PR-2026-0044", "intent": "approvals.request_status"}
+{"text": "has PO-2026-0071 been approved", "intent": "approvals.request_status"}
+{"text": "approve PO-2026-0071", "intent": "approvals.decide"}
+{"text": "reject APR-2026-0044 because the quote has expired", "intent": "approvals.decide"}
+{"text": "which integrations are connected", "intent": "integrations.status"}
+{"text": "is Salesforce connected", "intent": "integrations.status"}
+{"text": "find the Helvetia supply agreement", "intent": "documents.search"}
+{"text": "search documents for remote working", "intent": "documents.search"}
+{"text": "show the workflows", "intent": "workflows.status"}
+{"text": "did any workflow fail", "intent": "workflows.status"}
+{"text": "run the supplier evaluation workflow for Meridian Logistics", "intent": "workflows.run"}
+{"text": "start the monthly financial reporting workflow", "intent": "workflows.run"}
+{"text": "what is our remote working policy", "intent": "knowledge.ask"}
+{"text": "why did we choose Helvetia over Baltic", "intent": "knowledge.ask"}
+{"text": "what needs my attention", "intent": "platform.attention"}
+{"text": "anything urgent", "intent": "platform.attention"}
+{"text": "what can you do", "intent": "platform.capabilities"}
+{"text": "help", "intent": "platform.capabilities"}
+{"text": "What is the meaning of life?", "intent": null, "note": "out of scope"}
+{"text": "write me a poem about spring", "intent": null, "note": "out of scope"}
+{"text": "book a flight to Lisbon for Monday", "intent": null, "note": "out of scope"}
+{"text": "asdf qwerty zxcv", "intent": null, "note": "noise"}
+{"text": "translate this paragraph into German", "intent": null, "note": "out of scope"}
+{"text": "what is the weather in Turin tomorrow", "intent": null, "note": "out of scope"}
+{"text": "tell me a joke", "intent": null, "note": "out of scope"}
+{"text": "order a pizza for the team", "intent": null, "note": "out of scope"}

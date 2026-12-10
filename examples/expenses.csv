@@ -1,0 +1,7 @@
+Employee email,Date,Amount,Category,Description
+tom.becker@novatech.example,2026-11-03,64.50,travel,Train to the Verona site visit
+tom.becker@novatech.example,2026-11-04,38.00,meals,Lunch with the Verona facility team
+stefan.novak@novatech.example,2026-11-06,129.90,office,Label printer for the stock room
+emma.lindqvist@novatech.example,2026-11-10,612.00,training,Conference ticket
+nobody@novatech.example,2026-11-11,20.00,travel,Unknown employee (rejected by validation)
+tom.becker@novatech.example,2026-11-12,not a number,travel,Bad amount (rejected by validation)

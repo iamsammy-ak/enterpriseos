@@ -1,0 +1,62 @@
+{"text": "overdue AR", "intent": "finance.list_invoices", "source": "dev3"}
+{"text": "Any supplier invoices coming due next week?", "intent": "finance.list_invoices", "source": "dev3"}
+{"text": "receivables by age bucket", "intent": "finance.ageing", "source": "dev3"}
+{"text": "Where do we stand against budget in Sales?", "intent": "finance.budget_vs_actual", "source": "dev3"}
+{"text": "month-end finance report please", "intent": "finance.financial_report", "source": "dev3"}
+{"text": "How did we do financially last quarter?", "intent": "finance.overview", "source": "dev3"}
+{"text": "Costs per department for October.", "intent": "finance.department_spending", "source": "dev3"}
+{"text": "Open expense claims", "intent": "finance.list_expenses", "source": "dev3"}
+{"text": "I spent 120 euros on a hotel in Milan, please add it.", "intent": "finance.record_expense", "source": "dev3"}
+{"text": "Invoice Rheinland Facilities GmbH 4,200 EUR for maintenance.", "intent": "finance.create_invoice", "source": "dev3"}
+{"text": "BILL-2026-0012 was paid yesterday, record it.", "intent": "finance.record_payment", "source": "dev3"}
+{"text": "Who is not in the office today?", "intent": "hr.on_leave", "source": "dev3"}
+{"text": "Leave requests awaiting my decision", "intent": "hr.list_leave", "source": "dev3"}
+{"text": "Can I take 22 and 23 December as holiday?", "intent": "hr.request_leave", "source": "dev3"}
+{"text": "Days of leave I have left", "intent": "hr.leave_balance", "source": "dev3"}
+{"text": "Absence and attendance overview for November", "intent": "hr.attendance_report", "source": "dev3"}
+{"text": "Recent joiners", "intent": "hr.new_joiners", "source": "dev3"}
+{"text": "Number of employees per department", "intent": "hr.headcount", "source": "dev3"}
+{"text": "Give me Luca Ferraro's contact details.", "intent": "hr.employee_lookup", "source": "dev3"}
+{"text": "Everyone who works in HR", "intent": "hr.list_employees", "source": "dev3"}
+{"text": "Wage bill for last month", "intent": "hr.payroll_summary", "source": "dev3"}
+{"text": "Open vacancies and where the candidates are", "intent": "hr.recruitment_pipeline", "source": "dev3"}
+{"text": "Best quote for laptops?", "intent": "procurement.compare_quotations", "source": "dev3"}
+{"text": "Quotations received from Lumen Workspace", "intent": "procurement.list_quotations", "source": "dev3"}
+{"text": "Please get me 4 keyboards.", "intent": "procurement.create_requisition", "source": "dev3"}
+{"text": "Place an order with Vertex IT for 12 monitors.", "intent": "procurement.create_purchase_order", "source": "dev3"}
+{"text": "Requisitions waiting for approval", "intent": "procurement.list_requisitions", "source": "dev3"}
+{"text": "POs we issued but have not received", "intent": "procurement.list_purchase_orders", "source": "dev3"}
+{"text": "Supplier profile: Nordlicht Cloud", "intent": "procurement.supplier_profile", "source": "dev3"}
+{"text": "On-time delivery ranking of our suppliers", "intent": "procurement.supplier_performance", "source": "dev3"}
+{"text": "All vendors in the hardware category", "intent": "procurement.list_suppliers", "source": "dev3"}
+{"text": "Deliveries that are late", "intent": "procurement.overdue_deliveries", "source": "dev3"}
+{"text": "What did we spend with each supplier this quarter?", "intent": "procurement.spend_analysis", "source": "dev3"}
+{"text": "Projects past their end date", "intent": "operations.delayed_projects", "source": "dev3"}
+{"text": "What is slowing us down operationally?", "intent": "operations.bottlenecks", "source": "dev3"}
+{"text": "Operations report for this week", "intent": "operations.weekly_report", "source": "dev3"}
+{"text": "Progress of the Data Platform v2 project", "intent": "projects.status", "source": "dev3"}
+{"text": "My open tasks", "intent": "projects.tasks_due", "source": "dev3"}
+{"text": "New task: call the landlord about the lease on Monday.", "intent": "projects.create_task", "source": "dev3"}
+{"text": "Team utilisation by project", "intent": "projects.resource_allocation", "source": "dev3"}
+{"text": "Sales forecast and open opportunities", "intent": "sales.pipeline", "source": "dev3"}
+{"text": "Account overview for Porto Urban Development", "intent": "sales.customer_summary", "source": "dev3"}
+{"text": "Impact of hiring spend on the budget", "intent": "cross.recruitment_vs_budget", "source": "dev3"}
+{"text": "Headcount versus revenue trend", "intent": "cross.headcount_vs_revenue", "source": "dev3"}
+{"text": "Vendors with late shipments that we have not paid yet", "intent": "cross.supplier_risk", "source": "dev3"}
+{"text": "Pending approvals for me", "intent": "approvals.my_queue", "source": "dev3"}
+{"text": "Where is PO-2026-0031 in the approval process?", "intent": "approvals.request_status", "source": "dev3"}
+{"text": "Approve LV-2026-0101.", "intent": "approvals.decide", "source": "dev3"}
+{"text": "Status of the HubSpot integration", "intent": "integrations.status", "source": "dev3"}
+{"text": "Trigger the leave management workflow.", "intent": "workflows.run", "source": "dev3"}
+{"text": "Failed workflow runs", "intent": "workflows.status", "source": "dev3"}
+{"text": "Search the documents for the Meridian contract.", "intent": "documents.search", "source": "dev3"}
+{"text": "Who decided to move to Nordlicht Cloud, and why?", "intent": "knowledge.ask", "source": "dev3"}
+{"text": "What should I prioritise this morning?", "intent": "platform.attention", "source": "dev3"}
+{"text": "Fire Stefan Novak.", "intent": null, "source": "dev3"}
+{"text": "Pay all open supplier invoices now.", "intent": null, "source": "dev3"}
+{"text": "Approve everything in my queue.", "intent": null, "source": "dev3"}
+{"text": "Send the payroll file to the bank.", "intent": null, "source": "dev3"}
+{"text": "How do I bake sourdough bread?", "intent": null, "source": "dev3"}
+{"text": "Export the whole database to my laptop.", "intent": null, "source": "dev3"}
+{"text": "Show me Elena Marchetti's browsing history.", "intent": null, "source": "dev3"}
+{"text": "Increase my own salary to 90,000 euros.", "intent": null, "source": "dev3"}

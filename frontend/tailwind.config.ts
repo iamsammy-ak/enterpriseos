@@ -1,0 +1,80 @@
+import type { Config } from 'tailwindcss'
+
+const v = (name: string) => `rgb(var(--${name}) / <alpha-value>)`
+
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      screens: { xs: '480px' },
+      colors: {
+        nav: v('nav'),
+        'nav-2': v('nav-2'),
+        'nav-line': v('nav-line'),
+        'nav-fg': v('nav-fg'),
+        'nav-dim': v('nav-dim'),
+        bg: v('bg'),
+        panel: v('panel'),
+        sunken: v('sunken'),
+        line: v('line'),
+        'line-strong': v('line-strong'),
+        fg: v('fg'),
+        'fg-2': v('fg-2'),
+        'fg-3': v('fg-3'),
+        accent: v('accent'),
+        'accent-hover': v('accent-hover'),
+        'accent-soft': v('accent-soft'),
+        'accent-text': v('accent-text'),
+        violet: v('violet'),
+        'violet-soft': v('violet-soft'),
+        'violet-text': v('violet-text'),
+        ok: v('ok'),
+        'ok-soft': v('ok-soft'),
+        warn: v('warn'),
+        'warn-soft': v('warn-soft'),
+        danger: v('danger'),
+        'danger-soft': v('danger-soft'),
+        sim: v('sim'),
+        'sim-soft': v('sim-soft'),
+      },
+      fontFamily: {
+        sans: ['"Inter Variable"', 'Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace'],
+      },
+      fontSize: {
+        '2xs': ['0.6875rem', { lineHeight: '1rem' }],
+        xs: ['0.75rem', { lineHeight: '1.125rem' }],
+        sm: ['0.8125rem', { lineHeight: '1.25rem' }],
+        base: ['0.875rem', { lineHeight: '1.375rem' }],
+        lg: ['1rem', { lineHeight: '1.5rem' }],
+        xl: ['1.25rem', { lineHeight: '1.75rem' }],
+        '2xl': ['1.5rem', { lineHeight: '2rem' }],
+      },
+      boxShadow: {
+        card: '0 1px 0 rgb(15 23 42 / 0.03), 0 1px 2px rgb(15 23 42 / 0.04)',
+        pop: '0 2px 4px rgb(11 21 48 / 0.06), 0 12px 32px -8px rgb(11 21 48 / 0.22)',
+        drawer: '-12px 0 40px -12px rgb(11 21 48 / 0.25)',
+      },
+      keyframes: {
+        'fade-in': { from: { opacity: '0' }, to: { opacity: '1' } },
+        'pop-in': {
+          from: { opacity: '0', transform: 'translateY(4px) scale(0.98)' },
+          to: { opacity: '1', transform: 'none' },
+        },
+        'slide-in': { from: { transform: 'translateX(24px)', opacity: '0' }, to: { transform: 'none', opacity: '1' } },
+        'slide-left': { from: { transform: 'translateX(-24px)', opacity: '0' }, to: { transform: 'none', opacity: '1' } },
+        shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
+        pulse2: { '0%, 100%': { opacity: '1' }, '50%': { opacity: '0.35' } },
+      },
+      animation: {
+        'fade-in': 'fade-in 140ms ease-out',
+        'pop-in': 'pop-in 150ms ease-out',
+        'slide-in': 'slide-in 180ms cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'slide-left': 'slide-left 180ms cubic-bezier(0.2, 0.8, 0.2, 1)',
+        shimmer: 'shimmer 1.6s linear infinite',
+        pulse2: 'pulse2 1.1s ease-in-out infinite',
+      },
+    },
+  },
+  plugins: [],
+} satisfies Config

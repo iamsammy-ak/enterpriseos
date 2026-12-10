@@ -1,0 +1,78 @@
+{"text": "Can you pull up every bill we haven't paid yet?", "intent": "finance.list_invoices", "source": "dev2"}
+{"text": "Which customers are behind on their payments?", "intent": "finance.list_invoices", "source": "dev2"}
+{"text": "Give me the debtor ageing.", "intent": "finance.ageing", "source": "dev2"}
+{"text": "How does spending compare to the budget for HR?", "intent": "finance.budget_vs_actual", "source": "dev2"}
+{"text": "Have we blown the budget anywhere?", "intent": "finance.budget_vs_actual", "source": "dev2"}
+{"text": "Produce the quarterly financial statement for the directors.", "intent": "finance.financial_report", "source": "dev2"}
+{"text": "What were sales and costs in Q3?", "intent": "finance.overview", "source": "dev2"}
+{"text": "Are we making money this year?", "intent": "finance.overview", "source": "dev2"}
+{"text": "Which team is spending the most?", "intent": "finance.department_spending", "source": "dev2"}
+{"text": "Let me see the ledger balances.", "intent": "finance.trial_balance", "source": "dev2"}
+{"text": "What expenses have I claimed this year?", "intent": "finance.list_expenses", "source": "dev2"}
+{"text": "Add an expense: 45 euros for a taxi to the airport.", "intent": "finance.record_expense", "source": "dev2"}
+{"text": "Bill Solara Hotels 8,000 EUR for the dashboard subscription.", "intent": "finance.create_invoice", "source": "dev2"}
+{"text": "Record that INV-2026-0090 has been paid.", "intent": "finance.record_payment", "source": "dev2"}
+{"text": "Cut the Operations training budget to 5,000 EUR for Q1 2027.", "intent": "finance.set_budget", "source": "dev2"}
+{"text": "Is anybody out sick today?", "intent": "hr.on_leave", "source": "dev2"}
+{"text": "Who from Sales is on vacation this week?", "intent": "hr.on_leave", "source": "dev2"}
+{"text": "Please put me down for leave on 3 and 4 February.", "intent": "hr.request_leave", "source": "dev2"}
+{"text": "I want to take Monday off.", "intent": "hr.request_leave", "source": "dev2"}
+{"text": "How much annual leave have I got remaining?", "intent": "hr.leave_balance", "source": "dev2"}
+{"text": "Any leave requests I still have to decide?", "intent": "hr.list_leave", "source": "dev2"}
+{"text": "Attendance figures for the Operations department this month.", "intent": "hr.attendance_report", "source": "dev2"}
+{"text": "Which people came on board since September?", "intent": "hr.new_joiners", "source": "dev2"}
+{"text": "How many staff are there in each department?", "intent": "hr.headcount", "source": "dev2"}
+{"text": "What is Hannah Vogel's job title?", "intent": "hr.employee_lookup", "source": "dev2"}
+{"text": "Show me the people working in Finance.", "intent": "hr.list_employees", "source": "dev2"}
+{"text": "Total salary cost by department, please.", "intent": "hr.payroll_summary", "source": "dev2"}
+{"text": "Can I see my pay slips?", "intent": "hr.my_payslips", "source": "dev2"}
+{"text": "How many candidates are at the interview stage?", "intent": "hr.recruitment_pipeline", "source": "dev2"}
+{"text": "Is the induction of the new joiners on track?", "intent": "hr.onboarding_status", "source": "dev2"}
+{"text": "Compare the bids we got for monitors.", "intent": "procurement.compare_quotations", "source": "dev2"}
+{"text": "Which quotes are still valid?", "intent": "procurement.list_quotations", "source": "dev2"}
+{"text": "We need two more desks, can you raise a request?", "intent": "procurement.create_requisition", "source": "dev2"}
+{"text": "Buy 6 laptops from Vertex IT.", "intent": "procurement.create_purchase_order", "source": "dev2"}
+{"text": "Send PR-2026-0040 off for approval.", "intent": "procurement.submit_requisition", "source": "dev2"}
+{"text": "What have I requisitioned lately?", "intent": "procurement.list_requisitions", "source": "dev2"}
+{"text": "Which POs have not been delivered in full?", "intent": "procurement.list_purchase_orders", "source": "dev2"}
+{"text": "Release PO-2026-0044 to the vendor.", "intent": "procurement.issue_purchase_order", "source": "dev2"}
+{"text": "What do we know about Vertex IT?", "intent": "procurement.supplier_profile", "source": "dev2"}
+{"text": "Which vendors deliver on time and which do not?", "intent": "procurement.supplier_performance", "source": "dev2"}
+{"text": "Who supplies our packaging?", "intent": "procurement.list_suppliers", "source": "dev2"}
+{"text": "What deliveries are we still waiting for that should have arrived?", "intent": "procurement.overdue_deliveries", "source": "dev2"}
+{"text": "Top suppliers by purchasing volume this year.", "intent": "procurement.spend_analysis", "source": "dev2"}
+{"text": "Is any project going to miss its deadline?", "intent": "operations.delayed_projects", "source": "dev2"}
+{"text": "What is blocking the teams right now?", "intent": "operations.bottlenecks", "source": "dev2"}
+{"text": "Give me the weekly operations digest.", "intent": "operations.weekly_report", "source": "dev2"}
+{"text": "How are the operations metrics?", "intent": "operations.kpis", "source": "dev2"}
+{"text": "Where does the Alpine Retail Rollout stand?", "intent": "projects.status", "source": "dev2"}
+{"text": "What is on my to-do list?", "intent": "projects.tasks_due", "source": "dev2"}
+{"text": "Create a to-do for me: send the revised quote to Solara by Thursday.", "intent": "projects.create_task", "source": "dev2"}
+{"text": "Is anyone on the team overloaded?", "intent": "projects.resource_allocation", "source": "dev2"}
+{"text": "How many deals are in negotiation?", "intent": "sales.pipeline", "source": "dev2"}
+{"text": "What is the story with Solara Hotels as a customer?", "intent": "sales.customer_summary", "source": "dev2"}
+{"text": "Are recruitment agency costs pushing HR over budget?", "intent": "cross.recruitment_vs_budget", "source": "dev2"}
+{"text": "Has revenue kept pace with the number of employees?", "intent": "cross.headcount_vs_revenue", "source": "dev2"}
+{"text": "Which suppliers owe us deliveries while we owe them money?", "intent": "cross.supplier_risk", "source": "dev2"}
+{"text": "Give me a scorecard for each department.", "intent": "cross.department_scorecards", "source": "dev2"}
+{"text": "Do I have anything to sign off?", "intent": "approvals.my_queue", "source": "dev2"}
+{"text": "Was my expense claim approved?", "intent": "approvals.request_status", "source": "dev2"}
+{"text": "Reject PR-2026-0041 because it is a duplicate.", "intent": "approvals.decide", "source": "dev2"}
+{"text": "Is the SAP connector live or simulated?", "intent": "integrations.status", "source": "dev2"}
+{"text": "Kick off the supplier evaluation workflow for Helvetia Components.", "intent": "workflows.run", "source": "dev2"}
+{"text": "Which workflow runs are stuck waiting?", "intent": "workflows.status", "source": "dev2"}
+{"text": "Look for the remote working policy document.", "intent": "documents.search", "source": "dev2"}
+{"text": "Why was the cloud migration approach chosen?", "intent": "knowledge.ask", "source": "dev2"}
+{"text": "What are the rules for claiming travel expenses?", "intent": "knowledge.ask", "source": "dev2"}
+{"text": "Anything I should deal with first today?", "intent": "platform.attention", "source": "dev2"}
+{"text": "What are you able to do?", "intent": "platform.capabilities", "source": "dev2"}
+{"text": "Remove Tom Becker from the payroll.", "intent": null, "source": "dev2"}
+{"text": "Wire the supplier payment through the bank now.", "intent": null, "source": "dev2"}
+{"text": "Email the overdue customers a reminder.", "intent": null, "source": "dev2"}
+{"text": "What is the capital of Portugal?", "intent": null, "source": "dev2"}
+{"text": "Summarise the latest news about our competitors.", "intent": null, "source": "dev2"}
+{"text": "Change Sofia Ricci's password.", "intent": null, "source": "dev2"}
+{"text": "Play some music.", "intent": null, "source": "dev2"}
+{"text": "Give everyone in Engineering a 10 percent raise.", "intent": null, "source": "dev2"}
+{"text": "Schedule a meeting with Luca for Friday.", "intent": null, "source": "dev2"}
+{"text": "Hide the rejected approvals from the audit log.", "intent": null, "source": "dev2"}

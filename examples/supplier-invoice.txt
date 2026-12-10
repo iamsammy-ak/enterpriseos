@@ -1,0 +1,14 @@
+INVOICE
+
+Supplier: Nordlicht Cloud GmbH
+Invoice number: NC-2026-1187
+Invoice date: 2026-11-12
+Due date: 2026-12-12
+
+Description: Cloud hosting, November 2026
+
+Net amount: 4,800.00 EUR
+VAT (22%): 1,056.00 EUR
+Total: 5,856.00 EUR
+
+Bill to: NovaTech Systems S.r.l., Turin

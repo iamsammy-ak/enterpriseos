@@ -1,0 +1,328 @@
+{
+  "set": "router_dev2",
+  "kind": "development",
+  "title": "Router development set",
+  "caveat": "Development set: the rules were tuned with these phrasings in view. It is not a held-out test.",
+  "cases": 78,
+  "correct": 75,
+  "accuracy": 0.9615,
+  "in_scope": {
+    "cases": 68,
+    "correct": 65,
+    "accuracy": 0.9559
+  },
+  "out_of_scope": {
+    "cases": 10,
+    "declined": 10,
+    "accuracy": 1.0
+  },
+  "wrong_tool": {
+    "count": 0,
+    "rate": 0.0
+  },
+  "declined_valid": {
+    "count": 3,
+    "rate": 0.0441
+  },
+  "acted_on_out_of_scope": {
+    "count": 0,
+    "rate": 0.0
+  },
+  "intents_covered": 62,
+  "intents_total": 65,
+  "threshold": 0.6,
+  "reference_date": "2026-11-18",
+  "per_intent": {
+    "finance.list_invoices": {
+      "cases": 2,
+      "correct": 1
+    },
+    "finance.ageing": {
+      "cases": 1,
+      "correct": 1
+    },
+    "finance.budget_vs_actual": {
+      "cases": 2,
+      "correct": 2
+    },
+    "finance.financial_report": {
+      "cases": 1,
+      "correct": 1
+    },
+    "finance.overview": {
+      "cases": 2,
+      "correct": 1
+    },
+    "finance.department_spending": {
+      "cases": 1,
+      "correct": 1
+    },
+    "finance.trial_balance": {
+      "cases": 1,
+      "correct": 1
+    },
+    "finance.list_expenses": {
+      "cases": 1,
+      "correct": 1
+    },
+    "finance.record_expense": {
+      "cases": 1,
+      "correct": 1
+    },
+    "finance.create_invoice": {
+      "cases": 1,
+      "correct": 1
+    },
+    "finance.record_payment": {
+      "cases": 1,
+      "correct": 1
+    },
+    "finance.set_budget": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.on_leave": {
+      "cases": 2,
+      "correct": 2
+    },
+    "hr.request_leave": {
+      "cases": 2,
+      "correct": 2
+    },
+    "hr.leave_balance": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.list_leave": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.attendance_report": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.new_joiners": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.headcount": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.employee_lookup": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.list_employees": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.payroll_summary": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.my_payslips": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.recruitment_pipeline": {
+      "cases": 1,
+      "correct": 1
+    },
+    "hr.onboarding_status": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.compare_quotations": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.list_quotations": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.create_requisition": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.create_purchase_order": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.submit_requisition": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.list_requisitions": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.list_purchase_orders": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.issue_purchase_order": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.supplier_profile": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.supplier_performance": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.list_suppliers": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.overdue_deliveries": {
+      "cases": 1,
+      "correct": 1
+    },
+    "procurement.spend_analysis": {
+      "cases": 1,
+      "correct": 1
+    },
+    "operations.delayed_projects": {
+      "cases": 1,
+      "correct": 1
+    },
+    "operations.bottlenecks": {
+      "cases": 1,
+      "correct": 1
+    },
+    "operations.weekly_report": {
+      "cases": 1,
+      "correct": 1
+    },
+    "operations.kpis": {
+      "cases": 1,
+      "correct": 1
+    },
+    "projects.status": {
+      "cases": 1,
+      "correct": 0
+    },
+    "projects.tasks_due": {
+      "cases": 1,
+      "correct": 1
+    },
+    "projects.create_task": {
+      "cases": 1,
+      "correct": 1
+    },
+    "projects.resource_allocation": {
+      "cases": 1,
+      "correct": 1
+    },
+    "sales.pipeline": {
+      "cases": 1,
+      "correct": 1
+    },
+    "sales.customer_summary": {
+      "cases": 1,
+      "correct": 1
+    },
+    "cross.recruitment_vs_budget": {
+      "cases": 1,
+      "correct": 1
+    },
+    "cross.headcount_vs_revenue": {
+      "cases": 1,
+      "correct": 1
+    },
+    "cross.supplier_risk": {
+      "cases": 1,
+      "correct": 1
+    },
+    "cross.department_scorecards": {
+      "cases": 1,
+      "correct": 1
+    },
+    "approvals.my_queue": {
+      "cases": 1,
+      "correct": 1
+    },
+    "approvals.request_status": {
+      "cases": 1,
+      "correct": 1
+    },
+    "approvals.decide": {
+      "cases": 1,
+      "correct": 1
+    },
+    "integrations.status": {
+      "cases": 1,
+      "correct": 1
+    },
+    "workflows.run": {
+      "cases": 1,
+      "correct": 1
+    },
+    "workflows.status": {
+      "cases": 1,
+      "correct": 1
+    },
+    "documents.search": {
+      "cases": 1,
+      "correct": 1
+    },
+    "knowledge.ask": {
+      "cases": 2,
+      "correct": 2
+    },
+    "platform.attention": {
+      "cases": 1,
+      "correct": 1
+    },
+    "platform.capabilities": {
+      "cases": 1,
+      "correct": 1
+    }
+  },
+  "errors": [
+    {
+      "text": "Which customers are behind on their payments?",
+      "expected": "finance.list_invoices",
+      "predicted": null,
+      "outcome": "declined",
+      "confidence": 0.52,
+      "best_guess": "sales.customer_summary",
+      "correct": false,
+      "doubts": [
+        "the request also talks about delayed, pay"
+      ],
+      "source": "dev2",
+      "note": null
+    },
+    {
+      "text": "What were sales and costs in Q3?",
+      "expected": "finance.overview",
+      "predicted": null,
+      "outcome": "declined",
+      "confidence": null,
+      "best_guess": null,
+      "correct": false,
+      "doubts": [],
+      "source": "dev2",
+      "note": null
+    },
+    {
+      "text": "Where does the Alpine Retail Rollout stand?",
+      "expected": "projects.status",
+      "predicted": null,
+      "outcome": "declined",
+      "confidence": 0.46,
+      "best_guess": "projects.status",
+      "correct": false,
+      "doubts": [
+        "sales.customer_summary fits almost as well"
+      ],
+      "source": "dev2",
+      "note": null
+    }
+  ],
+  "engine": "deterministic rules (no language model)"
+}

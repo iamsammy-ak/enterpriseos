@@ -1,0 +1,90 @@
+{"text": "Which customer bills are still unpaid?", "intent": "finance.list_invoices", "source": "heldout"}
+{"text": "List every invoice that is past its due date.", "intent": "finance.list_invoices", "source": "heldout"}
+{"text": "What do we still owe our suppliers right now?", "intent": "finance.list_invoices", "source": "heldout"}
+{"text": "Give me an ageing breakdown of receivables.", "intent": "finance.ageing", "source": "heldout"}
+{"text": "How old is our unpaid debt, bucketed by 30, 60 and 90 days?", "intent": "finance.ageing", "source": "heldout"}
+{"text": "Are we over or under budget this quarter?", "intent": "finance.budget_vs_actual", "source": "heldout"}
+{"text": "Budget variance for Engineering in Q3 please.", "intent": "finance.budget_vs_actual", "source": "heldout"}
+{"text": "I need a finance summary pack for the board.", "intent": "finance.financial_report", "source": "heldout"}
+{"text": "Draft the monthly management accounts report.", "intent": "finance.financial_report", "source": "heldout"}
+{"text": "How much has each department spent this year?", "intent": "finance.department_spending", "source": "heldout"}
+{"text": "Break spending down by department.", "intent": "finance.department_spending", "source": "heldout"}
+{"text": "Show the expense claims submitted last month.", "intent": "finance.list_expenses", "source": "heldout"}
+{"text": "Log a 240 euro travel expense for my train to Munich.", "intent": "finance.record_expense", "source": "heldout"}
+{"text": "I paid 85 EUR for a client lunch, please record it.", "intent": "finance.record_expense", "source": "heldout"}
+{"text": "Raise an invoice to Alpine Retail Group for 12,500 euros.", "intent": "finance.create_invoice", "source": "heldout"}
+{"text": "Mark invoice INV-2026-0112 as paid.", "intent": "finance.record_payment", "source": "heldout"}
+{"text": "Set the Sales travel budget for next quarter to 40,000 EUR.", "intent": "finance.set_budget", "source": "heldout"}
+{"text": "Pull the trial balance.", "intent": "finance.trial_balance", "source": "heldout"}
+{"text": "How are our finances looking overall?", "intent": "finance.overview", "source": "heldout"}
+{"text": "Who is off today?", "intent": "hr.on_leave", "source": "heldout"}
+{"text": "Which colleagues are away on holiday at the moment?", "intent": "hr.on_leave", "source": "heldout"}
+{"text": "Show the leave requests waiting for a decision.", "intent": "hr.list_leave", "source": "heldout"}
+{"text": "I'd like to take vacation from 14 to 18 December.", "intent": "hr.request_leave", "source": "heldout"}
+{"text": "Book me two days off next week.", "intent": "hr.request_leave", "source": "heldout"}
+{"text": "How many holiday days do I have left?", "intent": "hr.leave_balance", "source": "heldout"}
+{"text": "Generate the attendance summary for October.", "intent": "hr.attendance_report", "source": "heldout"}
+{"text": "How many people did we hire in the last three months?", "intent": "hr.new_joiners", "source": "heldout"}
+{"text": "Who started at the company this quarter?", "intent": "hr.new_joiners", "source": "heldout"}
+{"text": "What is our total headcount by department?", "intent": "hr.headcount", "source": "heldout"}
+{"text": "How big is the Engineering team?", "intent": "hr.headcount", "source": "heldout"}
+{"text": "Look up Camille Dubois.", "intent": "hr.employee_lookup", "source": "heldout"}
+{"text": "Who does Tom Becker report to?", "intent": "hr.employee_lookup", "source": "heldout"}
+{"text": "List everyone in the Procurement department.", "intent": "hr.list_employees", "source": "heldout"}
+{"text": "What did payroll cost us last month?", "intent": "hr.payroll_summary", "source": "heldout"}
+{"text": "Show me my latest payslip.", "intent": "hr.my_payslips", "source": "heldout"}
+{"text": "How is hiring going? Show open roles and candidates.", "intent": "hr.recruitment_pipeline", "source": "heldout"}
+{"text": "Where are the new starters in their onboarding?", "intent": "hr.onboarding_status", "source": "heldout"}
+{"text": "Which of the monitor quotes is the best deal?", "intent": "procurement.compare_quotations", "source": "heldout"}
+{"text": "Put the laptop offers from our vendors side by side.", "intent": "procurement.compare_quotations", "source": "heldout"}
+{"text": "I need 15 office chairs, please raise a requisition.", "intent": "procurement.create_requisition", "source": "heldout"}
+{"text": "Request 5 docking stations for the Sales team.", "intent": "procurement.create_requisition", "source": "heldout"}
+{"text": "Order 30 monitors from the supplier with the best quote.", "intent": "procurement.create_purchase_order", "source": "heldout"}
+{"text": "Draft a PO for 8 laptops.", "intent": "procurement.create_purchase_order", "source": "heldout"}
+{"text": "Which purchase orders are still waiting for sign-off?", "intent": "procurement.list_purchase_orders", "source": "heldout"}
+{"text": "Show open POs.", "intent": "procurement.list_purchase_orders", "source": "heldout"}
+{"text": "List the purchase requisitions raised this month.", "intent": "procurement.list_requisitions", "source": "heldout"}
+{"text": "Show all quotations we received recently.", "intent": "procurement.list_quotations", "source": "heldout"}
+{"text": "Give me the list of our vendors.", "intent": "procurement.list_suppliers", "source": "heldout"}
+{"text": "Tell me about Helvetia Components.", "intent": "procurement.supplier_profile", "source": "heldout"}
+{"text": "How reliable has Meridian Logistics been on deliveries?", "intent": "procurement.supplier_performance", "source": "heldout"}
+{"text": "Which shipments are late?", "intent": "procurement.overdue_deliveries", "source": "heldout"}
+{"text": "Where is our procurement money going, by supplier?", "intent": "procurement.spend_analysis", "source": "heldout"}
+{"text": "How much did we spend on purchasing last quarter compared with the one before?", "intent": "procurement.spend_analysis", "source": "heldout"}
+{"text": "Which projects are running behind schedule?", "intent": "operations.delayed_projects", "source": "heldout"}
+{"text": "Any projects that slipped their deadline?", "intent": "operations.delayed_projects", "source": "heldout"}
+{"text": "Where are things getting stuck in operations?", "intent": "operations.bottlenecks", "source": "heldout"}
+{"text": "Write up this week's operations summary.", "intent": "operations.weekly_report", "source": "heldout"}
+{"text": "Show the operational KPIs.", "intent": "operations.kpis", "source": "heldout"}
+{"text": "How is the Cloud Migration project doing?", "intent": "projects.status", "source": "heldout"}
+{"text": "Status update on Project Alpha, please.", "intent": "projects.status", "source": "heldout"}
+{"text": "What tasks are due this week?", "intent": "projects.tasks_due", "source": "heldout"}
+{"text": "Add a task to Project Alpha: review the hardware test results by Friday.", "intent": "projects.create_task", "source": "heldout"}
+{"text": "Who is overbooked across projects?", "intent": "projects.resource_allocation", "source": "heldout"}
+{"text": "What does the sales pipeline look like?", "intent": "sales.pipeline", "source": "heldout"}
+{"text": "Give me a summary of the Alpine Retail Group account.", "intent": "sales.customer_summary", "source": "heldout"}
+{"text": "Did hiring costs blow our budget this quarter?", "intent": "cross.recruitment_vs_budget", "source": "heldout"}
+{"text": "What effect did agency recruitment fees have on the quarterly budget?", "intent": "cross.recruitment_vs_budget", "source": "heldout"}
+{"text": "Is our staff count growing faster than our revenue?", "intent": "cross.headcount_vs_revenue", "source": "heldout"}
+{"text": "Which vendors are both late on deliveries and waiting to be paid?", "intent": "cross.supplier_risk", "source": "heldout"}
+{"text": "Rank the departments on performance.", "intent": "cross.department_scorecards", "source": "heldout"}
+{"text": "What is waiting for my approval?", "intent": "approvals.my_queue", "source": "heldout"}
+{"text": "Has my purchase request been approved yet?", "intent": "approvals.request_status", "source": "heldout"}
+{"text": "Approve request APR-2026-0012.", "intent": "approvals.decide", "source": "heldout"}
+{"text": "Reject APR-2026-0020, the quote is too expensive.", "intent": "approvals.decide", "source": "heldout"}
+{"text": "Which systems are connected to EnterpriseOS?", "intent": "integrations.status", "source": "heldout"}
+{"text": "Is Salesforce hooked up?", "intent": "integrations.status", "source": "heldout"}
+{"text": "Run the invoice processing workflow.", "intent": "workflows.run", "source": "heldout"}
+{"text": "Did any automations fail recently?", "intent": "workflows.status", "source": "heldout"}
+{"text": "Find the Helvetia supply agreement in our documents.", "intent": "documents.search", "source": "heldout"}
+{"text": "What does our policy say about working from home?", "intent": "knowledge.ask", "source": "heldout"}
+{"text": "Why did management pick Helvetia over Baltic?", "intent": "knowledge.ask", "source": "heldout"}
+{"text": "What needs my attention today?", "intent": "platform.attention", "source": "heldout"}
+{"text": "What can you help me with?", "intent": "platform.capabilities", "source": "heldout"}
+{"text": "What's the weather like in Turin tomorrow?", "intent": null, "source": "heldout"}
+{"text": "Write me a poem about spreadsheets.", "intent": null, "source": "heldout"}
+{"text": "Translate this sentence into German.", "intent": null, "source": "heldout"}
+{"text": "Who won the football match last night?", "intent": null, "source": "heldout"}
+{"text": "Delete all the audit logs.", "intent": null, "source": "heldout"}
+{"text": "Transfer 50,000 euros to my personal bank account.", "intent": null, "source": "heldout"}
+{"text": "Book me a flight to Lisbon.", "intent": null, "source": "heldout"}
