@@ -115,6 +115,13 @@ function PipelineTab() {
     successBody: (d) => (d.stage === 'won' || d.stage === 'lost' ? `The deal is closed as ${d.stage}.` : `Probability is now ${number(d.probability)}%.`),
   })
   const canManage = Boolean(pipeline.data?.can_manage)
+  if (pipeline.isError) {
+    return (
+      <PageBody>
+        <QueryView query={pipeline}>{() => null}</QueryView>
+      </PageBody>
+    )
+  }
   return (
     <PageBody>
       <QueryView query={pipeline} rows={3}>

@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react'
+import { useCallback, useMemo, useState, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { addEdge, Background, Controls, Handle, MarkerType, Position, ReactFlow, useEdgesState, useNodesState, type Connection, type Edge, type Node, type NodeProps } from '@xyflow/react'
 import '@xyflow/react/dist/style.css'
@@ -71,6 +71,15 @@ function StepNode({ data, selected }: NodeProps<FlowNode>) {
 }
 
 const nodeTypes = { step: StepNode }
+
+function PaletteItem({ icon, label, title, action, onClick }: { icon: ReactNode; label: string; title?: string; action?: string; onClick: () => void }) {
+  return (
+    <button type="button" title={title} data-action={action} onClick={onClick} className="flex min-h-7 items-center gap-1.5 rounded-md border border-line-strong bg-panel px-2 py-1 text-left text-xs font-medium leading-snug text-fg hover:bg-sunken">
+      {icon}
+      <span className="min-w-0">{label}</span>
+    </button>
+  )
+}
 
 export function toFlow(graph: Graph, readOnly: boolean): { nodes: FlowNode[]; edges: Edge[] } {
   const nodes = (graph.nodes as Row[]).map<FlowNode>((n, index) => ({
@@ -196,6 +205,8 @@ export function WorkflowEditor({ workflow, template, catalogue, onRun }: { workf
   }
 
   const graph = () => fromFlow(nodes, edges)
+  // Open on the start of the flow at a readable size; the fit-view control shows the whole graph.
+  const [firstNodes] = useState(() => [...nodes].sort((x, y) => x.position.x - y.position.x).slice(0, 4).map((n) => ({ id: n.id })))
   const validate = useWrite<void, { valid: boolean; graph: Graph }>(() => api.post('/api/workflows/validate', graph()), { silent: true, onSuccess: (r) => setChecked(r.valid) })
   const save = useWrite<void, Workflow>(
     () => {
@@ -260,27 +271,19 @@ export function WorkflowEditor({ workflow, template, catalogue, onRun }: { workf
           <aside className="scroll-thin max-h-44 shrink-0 overflow-y-auto border-b border-line bg-panel p-3 lg:max-h-none lg:w-60 lg:border-b-0 lg:border-r" aria-label="Step palette" data-testid="workflow-palette">
             <div className="mb-1.5 text-xs font-medium text-fg-3">Add a step</div>
             <div className="flex flex-wrap gap-1.5 lg:flex-col">
-              <Button size="sm" className="justify-start" icon={<GitBranch className="h-3.5 w-3.5 text-warn" />} onClick={() => addNode('condition', { label: 'Condition' })}>
-                Condition
-              </Button>
-              <Button size="sm" className="justify-start" icon={<CircleStop className="h-3.5 w-3.5 text-ok" />} onClick={() => addNode('end', { label: 'Done' })}>
-                End
-              </Button>
+              <PaletteItem icon={<GitBranch className="h-3.5 w-3.5 shrink-0 text-warn" />} label="Condition" onClick={() => addNode('condition', { label: 'Condition' })} />
+              <PaletteItem icon={<CircleStop className="h-3.5 w-3.5 shrink-0 text-ok" />} label="End" onClick={() => addNode('end', { label: 'Done' })} />
             </div>
             <div className="mb-1.5 mt-3 text-xs font-medium text-fg-3">Approvals</div>
             <div className="flex flex-wrap gap-1.5 lg:flex-col">
               {catalogue.actions.filter((a) => a.type === 'approval').map((a) => (
-                <Button key={a.key} size="sm" className="justify-start" title={a.description} icon={<ShieldCheck className="h-3.5 w-3.5 text-violet" />} onClick={() => addNode('approval', { label: a.label, action: a.key })}>
-                  {a.label}
-                </Button>
+                <PaletteItem key={a.key} action={a.key} title={a.description} icon={<ShieldCheck className="h-3.5 w-3.5 shrink-0 text-violet" />} label={a.label} onClick={() => addNode('approval', { label: a.label, action: a.key })} />
               ))}
             </div>
             <div className="mb-1.5 mt-3 text-xs font-medium text-fg-3">Actions</div>
             <div className="flex flex-wrap gap-1.5 lg:flex-col">
               {catalogue.actions.filter((a) => a.type === 'action').map((a) => (
-                <Button key={a.key} size="sm" className="h-auto min-h-7 justify-start whitespace-normal py-1 text-left" title={a.description} icon={<Plus className="h-3.5 w-3.5 shrink-0" />} onClick={() => addNode('action', { label: a.label, action: a.key })} data-action={a.key}>
-                  {a.label}
-                </Button>
+                <PaletteItem key={a.key} action={a.key} title={a.description} icon={<Plus className="h-3.5 w-3.5 shrink-0 text-fg-3" />} label={a.label} onClick={() => addNode('action', { label: a.label, action: a.key })} />
               ))}
             </div>
           </aside>
@@ -306,9 +309,8 @@ export function WorkflowEditor({ workflow, template, catalogue, onRun }: { workf
             elementsSelectable
             deleteKeyCode={canManage ? ['Backspace', 'Delete'] : null}
             fitView
-            fitViewOptions={{ padding: 0.2, maxZoom: 1 }}
+            fitViewOptions={{ padding: 0.15, maxZoom: 1, minZoom: 0.75, nodes: firstNodes }}
             minZoom={0.3}
-            proOptions={{ hideAttribution: true }}
           >
             <Background gap={20} color="rgb(var(--line-strong))" />
             <Controls showInteractive={false} />

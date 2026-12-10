@@ -142,7 +142,7 @@ function PermissionsTab() {
                         {roles.map((role) => (
                           <th key={role.key} scope="col" className="px-2 py-2 text-center align-bottom text-xs font-medium text-fg-2" title={role.description}>
                             <div className="mx-auto max-w-[6.5rem] leading-tight text-fg">{role.name}</div>
-                            <div className="font-normal text-fg-3">{role.is_system ? 'system' : `${role.users} users`}</div>
+                            <div className="font-normal text-fg-3">{role.is_system ? 'system' : role.users === 1 ? '1 user' : `${role.users} users`}</div>
                           </th>
                         ))}
                       </tr>
