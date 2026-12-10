@@ -58,7 +58,7 @@ sequenceDiagram
 
 Three things make this more than a chat window on top of a database:
 
-| | |
+| What sets it apart | How |
 |---|---|
 | **It runs with no account and no API key** | A deterministic engine recognises the request, typed tools compute the answer from the records, and the header says "Deterministic engine: no language model connected". A model can be connected later to plan and to phrase replies; the tools still execute in code. |
 | **The agent has no back door** | Screens, agent, workflows and imports all reach the data through one service layer, as the signed-in person. The agent cannot do more than its user because it has no other way in. |
