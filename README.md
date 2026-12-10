@@ -20,7 +20,23 @@ projects and approvals), so that every screen and every request has real data be
 
 ## Screenshots
 
-<!-- screenshots -->
+All screenshots are from the bundled demo company with no language model connected.
+
+| The agent previews a purchase order before anything is executed | The approver decides in the Approval Center |
+|---|---|
+| ![Action preview in the agent workspace](assets/screenshots/agent-preview.png) | ![Approval Center](assets/screenshots/approvals.png) |
+
+| Executive Dashboard | Finance |
+|---|---|
+| ![Executive Dashboard](assets/screenshots/dashboard.png) | ![Finance module](assets/screenshots/finance.png) |
+
+| Workflow Automation | Audit Logs |
+|---|---|
+| ![Workflow Automation](assets/screenshots/workflows.png) | ![Audit Logs](assets/screenshots/audit.png) |
+
+Integrations state plainly what is connected, simulated or not connected:
+
+![Integrations](assets/screenshots/integrations.png)
 
 ## What is real and what is simulated
 
