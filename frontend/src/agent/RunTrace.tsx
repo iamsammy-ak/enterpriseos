@@ -9,15 +9,17 @@ import { describeStatus, stageSlots, type PlanStep, type StageSlot } from './run
 
 /** The chip that says who answered: exactly what the backend reported. */
 export function EngineChip({ engine, label, model, compact }: { engine?: string | null; label?: string | null; model?: string | null; compact?: boolean }) {
-  const isModel = engine === 'model' && model
-  const text = isModel ? String(model) : 'Deterministic engine'
+  const usesModel = Boolean(engine) && engine !== 'deterministic'
+  const isModel = usesModel && Boolean(model)
+  // Exactly what the backend reports: the model name, or the deterministic engine.
+  const text = isModel ? String(model) : usesModel ? (label ?? 'Language model') : 'Deterministic engine'
   return (
     <span
       title={label ?? (isModel ? `Planned and phrased by ${model}; tools ran in code` : 'Deterministic engine: no language model connected')}
       className={cx(
         'inline-flex items-center gap-1 whitespace-nowrap rounded-full border font-medium',
         compact ? 'px-1.5 py-px text-2xs' : 'px-2 py-0.5 text-xs',
-        isModel ? 'border-violet/30 bg-violet-soft text-violet-text' : 'border-line-strong bg-panel text-fg-2',
+        usesModel ? 'border-violet/30 bg-violet-soft text-violet-text' : 'border-line-strong bg-panel text-fg-2',
       )}
       data-testid="engine-chip"
     >

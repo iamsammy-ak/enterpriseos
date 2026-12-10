@@ -21,6 +21,7 @@ const WorkflowsPage = lazy(() => import('./pages/workflows/WorkflowsPage'))
 const ApprovalsPage = lazy(() => import('./pages/ApprovalsPage'))
 const AuditPage = lazy(() => import('./pages/AuditPage'))
 const AdminPage = lazy(() => import('./pages/AdminPage'))
+const NotificationsPage = lazy(() => import('./pages/NotificationsPage'))
 
 function NotFound() {
   return (
@@ -67,12 +68,14 @@ export default function App() {
             <Route path="operations/*" element={<OperationsPage />} />
             <Route path="sales/*" element={<SalesPage />} />
             <Route path="projects/*" element={<ProjectsPage />} />
-            <Route path="documents/*" element={<DocumentsPage />} />
+            <Route path="documents" element={<DocumentsPage />} />
+            <Route path="documents/:id" element={<DocumentsPage />} />
             <Route path="integrations/*" element={<IntegrationsPage />} />
             <Route path="workflows/*" element={<WorkflowsPage />} />
             <Route path="approvals/*" element={<ApprovalsPage />} />
             <Route path="audit/*" element={<AuditPage />} />
             <Route path="admin/*" element={<AdminPage />} />
+            <Route path="notifications" element={<NotificationsPage />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>

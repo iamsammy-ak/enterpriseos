@@ -369,7 +369,7 @@ export function Stat({ label, value, detail, tone, to }: { label: string; value:
   )
 }
 
-export function Note({ tone = 'info', children, className, icon }: { tone?: 'info' | 'warn' | 'sim' | 'danger' | 'ok' | 'violet'; children: ReactNode; className?: string; icon?: ReactNode }) {
+export function Note({ tone = 'info', children, className, icon, ...rest }: { tone?: 'info' | 'warn' | 'sim' | 'danger' | 'ok' | 'violet'; children: ReactNode; className?: string; icon?: ReactNode; 'data-testid'?: string }) {
   const tones = {
     info: 'border-accent/20 bg-accent-soft text-fg',
     warn: 'border-warn/25 bg-warn-soft text-fg',
@@ -379,7 +379,7 @@ export function Note({ tone = 'info', children, className, icon }: { tone?: 'inf
     sim: 'sim-hatch border-dashed border-sim/40 text-fg',
   }
   return (
-    <div className={cx('flex items-start gap-2 rounded-md border px-3 py-2 text-sm', tones[tone], className)}>
+    <div className={cx('flex items-start gap-2 rounded-md border px-3 py-2 text-sm', tones[tone], className)} {...rest}>
       {icon ? <span className="mt-0.5 shrink-0">{icon}</span> : null}
       <div className="min-w-0">{children}</div>
     </div>
